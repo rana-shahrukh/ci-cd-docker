@@ -327,6 +327,6 @@ This project is licensed under the [MIT License](LICENSE).
 
 **Muhammad Shahrukh**
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- GitHub: [@shahrukh_rana](https://github.com/shahrukh_rana)
 
 ⭐ If this project helped you learn Docker and CI/CD, consider giving it a star!
